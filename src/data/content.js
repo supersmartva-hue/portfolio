@@ -135,8 +135,8 @@ export const projects = [
     title: "PassVault — Password Manager",
     subtitle: "Secure password manager (web + browser extension)",
     description:
-      "A secure password management application with a companion browser extension, letting users store, generate, and autofill credentials safely across the web.",
-    tags: ["React", "JavaScript", "Chrome Extension API"],
+      "A secure password manager with AES-256 encryption and a companion Chrome extension, letting users store, generate, and autofill credentials safely across the web.",
+    tags: ["React", "JavaScript", "Chrome Extension API", "AES-256"],
     year: "",
     color: "from-slate-500 to-violet-500",
     image:
@@ -156,11 +156,11 @@ export const projects = [
     liveDemo: "https://eventhub-app.vercel.app/",
   },
   {
-    title: "Salaat + Task Reminder Web App",
-    subtitle: "Prayer times & daily task reminders",
+    title: "Niyyah — Salaat + Task Reminder",
+    subtitle: "Islamic productivity companion (web + mobile PWA)",
     description:
-      "A web application that provides prayer time reminders along with daily task management and notification features.",
-    tags: ["React", "JavaScript", "Firebase"],
+      "An Islamic productivity companion that brings prayer times, daily tasks and reminders together in one clean workspace — built so deen and the day stay in one place instead of five different apps.",
+    tags: ["React", "JavaScript", "Firebase", "PWA"],
     year: "",
     color: "from-emerald-500 to-teal-400",
     image:
