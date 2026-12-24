@@ -103,7 +103,8 @@ export const projects = [
     tags: ["React", "Vite", "Tailwind CSS", "FastAPI", "Supabase"],
     year: "2026",
     color: "from-emerald-500 to-lime-400",
-    image: "https://asli-ya-fake.vercel.app/images/phone.jpg",
+    image: "/projects/asli-ya-fake-1.jpg",
+    images: ["/projects/asli-ya-fake-1.jpg", "/projects/asli-ya-fake-2.jpg", "/projects/asli-ya-fake-3.jpg"],
     liveDemo: "https://asli-ya-fake.vercel.app/",
   },
   {
@@ -114,8 +115,8 @@ export const projects = [
     tags: ["React", "Node.js", "Express.js", "PostgreSQL", "Prisma"],
     year: "2026",
     color: "from-amber-500 to-rose-400",
-    image:
-      "https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1200&auto=format&fit=crop",
+    image: "/projects/salonease-1.jpg",
+    images: ["/projects/salonease-1.jpg", "/projects/salonease-2.jpg", "/projects/salonease-3.jpg"],
     liveDemo: "https://salonease-smoky.vercel.app/",
     github: "https://github.com/supersmartva-hue/salonease",
   },
@@ -127,8 +128,8 @@ export const projects = [
     tags: ["React", "JavaScript", "Firebase", "AI APIs"],
     year: "",
     color: "from-violet-500 to-blue-500",
-    image:
-      "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1200&h=825&q=80",
+    image: "/projects/study-scheduler-1.jpg",
+    images: ["/projects/study-scheduler-1.jpg", "/projects/study-scheduler-2.jpg", "/projects/study-scheduler-3.jpg"],
     github: "https://github.com/supersmartva-hue/Study_Shedular",
   },
   {
@@ -139,8 +140,8 @@ export const projects = [
     tags: ["React", "JavaScript", "Chrome Extension API", "AES-256"],
     year: "",
     color: "from-slate-500 to-violet-500",
-    image:
-      "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1200&h=825&q=80",
+    image: "/projects/passvault-1.jpg",
+    images: ["/projects/passvault-1.jpg", "/projects/passvault-2.jpg"],
     github: "https://github.com/supersmartva-hue/password-manager",
   },
   {
@@ -151,8 +152,8 @@ export const projects = [
     tags: ["React", "Node.js", "MongoDB"],
     year: "",
     color: "from-blue-500 to-cyan-400",
-    image:
-      "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&h=825&q=80",
+    image: "/projects/eventhub-1.jpg",
+    images: ["/projects/eventhub-1.jpg", "/projects/eventhub-2.jpg", "/projects/eventhub-3.jpg"],
     liveDemo: "https://eventhub-app.vercel.app/",
   },
   {
@@ -163,8 +164,8 @@ export const projects = [
     tags: ["React", "JavaScript", "Firebase", "PWA"],
     year: "",
     color: "from-emerald-500 to-teal-400",
-    image:
-      "https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=1200&h=825&q=80",
+    image: "/projects/niyyah-1.jpg",
+    images: ["/projects/niyyah-1.jpg", "/projects/niyyah-2.jpg", "/projects/niyyah-3.jpg"],
     github: "https://github.com/supersmartva-hue/niyyah-app/",
   },
   {
@@ -175,8 +176,8 @@ export const projects = [
     tags: ["React", "Node.js", "MongoDB"],
     year: "",
     color: "from-amber-500 to-orange-500",
-    image:
-      "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&h=825&q=80",
+    image: "/projects/expenseiq-1.jpg",
+    images: ["/projects/expenseiq-1.jpg", "/projects/expenseiq-2.jpg", "/projects/expenseiq-3.jpg"],
     liveDemo: "https://supersmartva-hue.github.io/expense-tracker/",
     github: "https://github.com/supersmartva-hue/expense-tracker",
   },
@@ -188,8 +189,8 @@ export const projects = [
     tags: ["React", "JavaScript", "Firebase"],
     year: "",
     color: "from-fuchsia-500 to-pink-500",
-    image:
-      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&h=825&q=80",
+    image: "/projects/shopnm-1.jpg",
+    images: ["/projects/shopnm-1.jpg", "/projects/shopnm-2.jpg", "/projects/shopnm-3.jpg"],
     liveDemo:
       "https://6a3fdb186af1e62ed16de0cf--guileless-paprenjak-368226.netlify.app/",
   },
