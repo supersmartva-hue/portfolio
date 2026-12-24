@@ -17,7 +17,14 @@ function ProjectCard({ project, index }) {
       }`}
     >
       <TiltCard className="w-full md:w-1/2" maxTilt={6}>
-        <div className="glass-strong relative overflow-hidden rounded-3xl p-2">
+        <a
+          href={project.liveDemo || project.github || "#projects"}
+          target={project.liveDemo || project.github ? "_blank" : undefined}
+          rel="noopener noreferrer"
+          data-cursor="hover"
+          aria-label={`Open ${project.title}`}
+          className="glass-strong relative block overflow-hidden rounded-3xl p-2"
+        >
           <div
             className={`group relative aspect-[16/11] w-full overflow-hidden rounded-2xl bg-gradient-to-br ${project.color}`}
           >
@@ -36,13 +43,24 @@ function ProjectCard({ project, index }) {
               <span className="h-2.5 w-2.5 rounded-full bg-white/30" />
               <span className="h-2.5 w-2.5 rounded-full bg-white/30" />
             </div>
-            <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
+            {project.liveDemo ? (
+              <span className="absolute right-4 top-12 inline-flex items-center gap-1.5 rounded-full bg-emerald-500/90 px-3 py-1 text-xs font-bold text-white shadow-lg">
+                <span className="h-2 w-2 animate-pulse rounded-full bg-white" />
+                LIVE
+              </span>
+            ) : null}
+            <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5 md:p-6">
               <span className="project-media-title font-display text-lg font-semibold text-white drop-shadow-lg md:text-xl">
                 {project.title}
               </span>
+              {project.liveDemo ? (
+                <span className="shrink-0 rounded-full bg-white px-3 py-1.5 text-xs font-bold text-black shadow-lg">
+                  Open live site ↗
+                </span>
+              ) : null}
             </div>
           </div>
-        </div>
+        </a>
       </TiltCard>
 
       <div className="w-full md:w-1/2">
@@ -93,9 +111,9 @@ function ProjectCard({ project, index }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-cursor="hover"
-                className="group inline-flex items-center gap-2 text-sm font-semibold text-white"
+                className="group inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-bold text-black transition-transform duration-300 hover:scale-105"
               >
-                Live Demo
+                ▶ Live Demo
                 <ArrowUpRight
                   size={16}
                   className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
