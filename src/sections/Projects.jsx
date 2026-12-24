@@ -1,7 +1,62 @@
+import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { projects } from "../data/content";
 import TiltCard from "../components/TiltCard";
+
+// Animated clip of real project screenshots: crossfade + slow zoom,
+// pauses on hover, respects prefers-reduced-motion.
+function ProjectSlideshow({ project }) {
+  const images = project.images?.length ? project.images : project.image ? [project.image] : [];
+  const [active, setActive] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const reduced = useRef(
+    typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+  );
+
+  useEffect(() => {
+    if (images.length < 2 || paused || reduced.current) return;
+    const id = setInterval(() => setActive((a) => (a + 1) % images.length), 2800);
+    return () => clearInterval(id);
+  }, [images.length, paused]);
+
+  return (
+    <div
+      className="absolute inset-0"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+    >
+      {images.map((src, i) => (
+        <img
+          key={src}
+          src={src}
+          alt={i === 0 ? project.title : `${project.title} screenshot ${i + 1}`}
+          loading={i === 0 ? "eager" : "lazy"}
+          decoding="async"
+          className={`absolute inset-0 h-full w-full object-cover object-top transition-opacity duration-1000 ${
+            i === active ? "opacity-100" : "opacity-0"
+          } ${reduced.current ? "" : "project-kenburns"}`}
+          style={{ animationDelay: `${i * 1.4}s` }}
+        />
+      ))}
+      {images.length > 1 ? (
+        <div className="absolute bottom-16 left-1/2 z-10 flex -translate-x-1/2 gap-1.5 md:bottom-[4.5rem]">
+          {images.map((src, i) => (
+            <span
+              key={src}
+              className={`h-1.5 rounded-full shadow transition-all duration-500 ${
+                i === active ? "w-6 bg-white" : "w-1.5 bg-white/50"
+              }`}
+            />
+          ))}
+        </div>
+      ) : null}
+      <style>{`@keyframes project-kenburns { from { transform: scale(1); } to { transform: scale(1.08); } }
+        .project-kenburns { animation: project-kenburns 5.6s ease-in-out infinite alternate; }`}</style>
+    </div>
+  );
+}
 
 function ProjectCard({ project, index }) {
   const reversed = index % 2 === 1;
@@ -28,15 +83,7 @@ function ProjectCard({ project, index }) {
           <div
             className={`group relative aspect-[16/11] w-full overflow-hidden rounded-2xl bg-gradient-to-br ${project.color}`}
           >
-            {project.image ? (
-              <img
-                src={project.image}
-                alt={project.title}
-                loading="lazy"
-                decoding="async"
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
-            ) : null}
+            <ProjectSlideshow project={project} />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-black/10" />
             <div className="absolute inset-x-0 top-0 flex items-center gap-1.5 bg-black/25 px-4 py-2.5 backdrop-blur-sm">
               <span className="h-2.5 w-2.5 rounded-full bg-white/30" />
