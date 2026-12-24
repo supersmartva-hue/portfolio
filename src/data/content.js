@@ -39,7 +39,7 @@ export const aboutHeadline = {
 };
 
 export const aboutStats = [
-  { label: "Projects completed", value: 7, suffix: "+" },
+  { label: "Projects completed", value: 8, suffix: "+" },
   { label: "Technologies used", value: 25, suffix: "+" },
   { label: "Certificates earned", value: 5, suffix: "+" }, // matches the 5 verified certificates shown below; bump this back up once more are added
   { label: "Courses completed", value: 25, suffix: "+" }, // derived from these 5 verified certificate PDFs (4+3+10+4+4 courses)
@@ -96,6 +96,30 @@ export const skills = [
 
 export const projects = [
   {
+    title: "Asli ya Fake?",
+    subtitle: "Evidence-led scanner for suspicious job offers",
+    description:
+      "Paste a suspicious job message, link or payment screenshot and get an evidence-led risk report with red flags, company reviews and safe next steps — in English, Urdu and Roman Urdu. Built to protect students and job seekers in Pakistan from fake recruiters and upfront-fee scams.",
+    tags: ["React", "Vite", "Tailwind CSS", "FastAPI", "Supabase"],
+    year: "2026",
+    color: "from-emerald-500 to-lime-400",
+    image: "https://asli-ya-fake.vercel.app/images/phone.jpg",
+    liveDemo: "https://asli-ya-fake.vercel.app/",
+  },
+  {
+    title: "SalonEase",
+    subtitle: "Salon booking platform with email confirmations",
+    description:
+      "A full-stack single-salon booking app where customers browse services, choose their stylist, date and time, and receive an instant email confirmation — while the owner sees today's appointments in a live dashboard.",
+    tags: ["React", "Node.js", "Express.js", "PostgreSQL", "Prisma"],
+    year: "2026",
+    color: "from-amber-500 to-rose-400",
+    image:
+      "https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1200&auto=format&fit=crop",
+    liveDemo: "https://salonease-smoky.vercel.app/",
+    github: "https://github.com/supersmartva-hue/salonease",
+  },
+  {
     title: "Study Scheduler App + Browser Extension",
     subtitle: "AI-powered productivity app for students",
     description:
@@ -120,21 +144,10 @@ export const projects = [
     github: "https://github.com/supersmartva-hue/password-manager",
   },
   {
-    title: "AI Agent Web Application",
-    subtitle: "Conversational AI assistant & task automation",
-    description:
-      "A smart AI-powered web application inspired by Nolo AI that assists users through intelligent conversations and task automation.",
-    tags: ["React", "Node.js", "AI APIs"],
-    year: "",
-    color: "from-cyan-500 to-violet-500",
-    image:
-      "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&h=825&q=80",
-  },
-  {
     title: "EventHub",
     subtitle: "Event creation & management platform",
     description:
-      "A web application for creating, organizing, and managing events with an intuitive user interface.",
+      "An event discovery and hosting platform to browse concerts, tech talks, workshops and festivals by category, explore upcoming events and create your own event in minutes.",
     tags: ["React", "Node.js", "MongoDB"],
     year: "",
     color: "from-blue-500 to-cyan-400",
@@ -155,22 +168,23 @@ export const projects = [
     github: "https://github.com/supersmartva-hue/niyyah-app/",
   },
   {
-    title: "Expense Tracker",
+    title: "ExpenseIQ — Smart Expense Tracker",
     subtitle: "Personal finance & expense management",
     description:
-      "A modern expense management application that allows users to track income, expenses, and financial activities with detailed insights.",
+      "A smart expense tracker with income and expense totals, savings rate, spending-by-category insights, monthly overview and full transaction history.",
     tags: ["React", "Node.js", "MongoDB"],
     year: "",
     color: "from-amber-500 to-orange-500",
     image:
       "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&h=825&q=80",
     liveDemo: "https://supersmartva-hue.github.io/expense-tracker/",
+    github: "https://github.com/supersmartva-hue/expense-tracker",
   },
   {
-    title: "E-commerce Website",
+    title: "ShopNM — E-commerce Website",
     subtitle: "Modern online shopping platform",
     description:
-      "A responsive e-commerce platform featuring product listings, shopping cart functionality, and a modern user interface inspired by leading online marketplaces.",
+      "A responsive online store for electronics, fashion and jewelry, with shop-by-category browsing, featured products, trending picks and best sellers.",
     tags: ["React", "JavaScript", "Firebase"],
     year: "",
     color: "from-fuchsia-500 to-pink-500",
